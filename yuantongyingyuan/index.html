@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圆通影院最新电影最新电视剧_在线观影片单推荐_院线新片与热播剧集</title>
+<meta name="description" content="圆通影院最新电影最新电视剧片单总览，汇集院线新片、热播剧集、口碑榜单与观影指南，每日更新排片推荐，轻松找到想看的好片。">
+<meta name="keywords" content="圆通影院,最新电影,最新电视剧,院线新片,热播剧集">
+<link rel="canonical" href="https://www.yuantong-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "圆通影院",
+  "description": "圆通影院最新电影最新电视剧资讯与片单平台，提供院线新片排片、热播剧集推荐与观影指南。",
+  "url": "https://www.yuantong-cinema.example/",
+  "image": "https://picsum.photos/seed/yuantong-logo/600/600",
+  "telephone": "+86-000-0000-0000",
+  "openingHours": "Mo-Su 09:00-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "影城大道 88 号",
+    "addressLocality": "成都",
+    "addressRegion": "四川",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4bd8;
+  --brand-dark:#14318f;
+  --brand-soft:#e8eeff;
+  --accent:#ff6b39;
+  --ink:#141a2b;
+  --ink-2:#3c4767;
+  --ink-3:#6b7794;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,30,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,4vw,4.2rem) 0}
+.section-title{display:flex;align-items:center;gap:.6rem;margin-bottom:1.4rem}
+.section-title::before{content:"";width:.34rem;height:1.5rem;background:var(--brand);border-radius:4px}
+.section-lead{color:var(--ink-2);max-width:56ch;margin-bottom:2rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:.7rem;background:linear-gradient(135deg,var(--brand),#5b7cf0);display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;box-shadow:0 4px 12px rgba(31,75,216,.35)}
+.nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav-list a{display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.nav-list a:hover,.nav-list a.is-active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:.28rem}
+.nav-toggle span{display:block;width:1.1rem;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#12205e 0%,#1f4bd8 55%,#3a6bf0 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:36rem;height:36rem;background:radial-gradient(circle,rgba(255,107,57,.35),transparent 62%);border-radius:50%}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;padding:clamp(2.6rem,5vw,4.6rem) 0}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,1.1rem + 2.4vw,2.7rem);margin-bottom:.7rem}
+.hero p{color:#dbe4ff;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;background:none;font-family:inherit}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,107,57,.34)}
+.btn-primary:hover{background:#ff7e52;color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 22px 50px rgba(6,14,48,.4);aspect-ratio:16/10;object-fit:cover}
+.hero-stat{position:absolute;right:-.6rem;bottom:-1.2rem;background:#fff;color:var(--ink);border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:1.1rem}
+.hero-stat b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.hero-stat span{font-size:.76rem;color:var(--ink-3)}
+
+/* movie grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 16rem;max-width:22rem}
+.search-box input{width:100%;padding:.65rem .9rem .65rem 2.4rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.search-hint{font-size:.82rem;color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;position:relative}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{position:absolute;left:.6rem;top:.6rem;background:rgba(20,26,43,.78);color:#fff;font-size:.72rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.04em}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{font-size:.86rem;color:var(--ink-2);margin:0}
+.card-meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.8rem;flex-wrap:wrap}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{display:inline-flex;align-items:center;gap:.28rem;border:none;background:transparent;color:var(--ink-2);font-size:.82rem;cursor:pointer;padding:.3rem .45rem;border-radius:8px;font-family:inherit;transition:background .18s,color .18s}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.icon-btn.is-liked{color:var(--accent);font-weight:700}
+.icon-btn.is-saved{color:var(--brand);font-weight:700}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line);font-size:.9rem}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f2f6ff}
+tbody tr:last-child td{border-bottom:none}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c8d5f7}
+.news-date{font-weight:800;color:var(--brand);font-size:.8rem;writing-mode:horizontal-tb;text-align:center;line-height:1.35;min-width:3.2rem}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.readmore{display:inline-block;margin-top:.5rem;font-size:.82rem;font-weight:700}
+
+/* guide cards */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.guide-card{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.guide-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.guide-num{width:2.1rem;height:2.1rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);font-weight:800;display:grid;place-items:center;margin-bottom:.7rem}
+.guide-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.1rem;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+.faq-q:hover{background:#f4f7ff}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .22s}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.is-open .faq-a{max-height:20rem;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* membership */
+.member-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;background:linear-gradient(140deg,#14318f,#2f60e8);border-radius:20px;color:#fff;padding:clamp(1.6rem,3vw,2.8rem)}
+.member-wrap h2{color:#fff}
+.member-wrap p{color:#d8e2ff}
+.member-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.member-form input{flex:1 1 12rem;padding:.7rem .95rem;border-radius:999px;border:none;font-family:inherit;font-size:.92rem;color:var(--ink)}
+.member-form .btn{border-radius:999px;background:var(--accent);color:#fff}
+.member-msg{font-size:.85rem;color:#ffe0cf;margin-top:.7rem;min-height:1.2rem}
+
+/* footer */
+.site-footer{background:#0f1a3d;color:#c3cdea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c3cdea}
+.site-footer a:hover{color:#fff}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;padding-top:1rem;color:#93a0c6}
+
+/* floating */
+.back-top{position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,75,216,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(8px);z-index:70}
+.back-top.is-show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1rem);background:rgba(20,26,43,.92);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.6rem;padding-bottom:3.2rem}
+  .hero-media{order:-1}
+  .hero-stat{position:static;margin-top:1rem;display:inline-flex}
+  .member-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .nav.is-open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.65rem .8rem}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-date{text-align:left}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="圆通影院 首页">
+      <span class="logo-mark" aria-hidden="true">圆</span>
+      <span>圆通影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#films">最新电影</a></li>
+        <li><a href="#series">最新电视剧</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">2026年12月 · 每周更新</span>
+        <h1>圆通影院最新电影最新电视剧片单</h1>
+        <p>一家专注影迷体验的在线影院品牌。这里汇总当周最新电影与最新电视剧，覆盖院线新片、热播剧集、口碑佳作与冷门遗珠，并附上排片时间、时长与观影提示，帮你在众多选择中快速锁定今晚要看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看最新电影</a>
+          <a class="btn btn-ghost" href="#schedule">今日排片表</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/yuantong-hero/900/560" alt="圆通影院影厅银幕正在放映最新电影，观众席灯光渐暗" loading="eager" width="900" height="560">
+        <div class="hero-stat">
+          <div><b>36</b><span>本周新片</span></div>
+          <div><b>58</b><span>热播剧集</span></div>
+          <div><b>12</b><span>放映厅</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="films">
+    <div class="container">
+      <h2>最新电影 · 本周院线片单</h2>
+      <p class="section-lead">圆通影院最新电影栏目按类型与热度整理，每部影片都附有简要看点与时长标注。可通过关键词搜索或类型标签快速筛选，找到适合自己口味的院线新片。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="filmSearch">搜索最新电影</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名、类型或导演" autocomplete="off">
+        </div>
+        <div class="chips" id="filmChips" role="group" aria-label="电影类型筛选">
+          <button class="chip is-active" data-filter="全部" type="button">全部</button>
+          <button class="chip" data-filter="科幻" type="button">科幻</button>
+          <button class="chip" data-filter="剧情" type="button">剧情</button>
+          <button class="chip" data-filter="动作" type="button">动作</button>
+          <button class="chip" data-filter="动画" type="button">动画</button>
+          <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        </div>
+        <span class="search-hint" id="filmHint" aria-live="polite"></span>
+      </div>
+
+      <div class="card-grid" id="filmGrid">
+
+        <article class="card" data-type="科幻" data-title="深空回声 科幻 林见舟">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film1/640/400" alt="科幻最新电影深空回声剧照，宇航员在轨道空间站舷窗前回望地球" loading="lazy" width="640" height="400">
+            <span class="tag">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>深空回声</h3>
+            <p>一支深空探测队意外接收到来自三十年前的信号，科幻外壳下讲述人与人之间的信任与告别。</p>
+            <div class="card-meta"><span>科幻</span><span>128分钟</span><span>林见舟 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞深空回声">👍 <span class="num">218</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏深空回声">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="春潮渡口 剧情 苏禾">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film2/640/400" alt="剧情片春潮渡口剧照，江畔渡口老人在清晨薄雾中等候渡船" loading="lazy" width="640" height="400">
+            <span class="tag">口碑佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>春潮渡口</h3>
+            <p>返乡青年与守渡老人在一座即将停运的渡口重逢，细腻呈现小城家庭在时代变迁中的选择。</p>
+            <div class="card-meta"><span>剧情</span><span>112分钟</span><span>苏禾 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞春潮渡口">👍 <span class="num">174</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏春潮渡口">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-title="铁轨疾行 动作 程野">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film3/640/400" alt="动作片铁轨疾行剧照，列车车顶上的追逐场景与城市夜景" loading="lazy" width="640" height="400">
+            <span class="tag">高燃动作</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨疾行</h3>
+            <p>一场横跨三座城市的高铁追逐，动作设计强调真实特技与空间调度，节奏紧凑不拖沓。</p>
+            <div class="card-meta"><span>动作</span><span>118分钟</span><span>程野 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞铁轨疾行">👍 <span class="num">203</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏铁轨疾行">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="云上的面包房 动画 谷一">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film4/640/400" alt="动画电影云上的面包房剧照，漂浮在云层之间的小面包房与飞鸟" loading="lazy" width="640" height="400">
+            <span class="tag">亲子首选</span>
+          </div>
+          <div class="card-body">
+            <h3>云上的面包房</h3>
+            <p>手绘质感的奇幻动画，讲述一间会随云移动的面包房如何把香气送到城市每个角落。</p>
+            <div class="card-meta"><span>动画</span><span>96分钟</span><span>谷一 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞云上的面包房">👍 <span class="num">156</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏云上的面包房">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="第七个座位 悬疑 陆衡">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film5/640/400" alt="悬疑电影第七个座位剧照，旧影院放映厅里空着的第七排座位" loading="lazy" width="640" height="400">
+            <span class="tag">烧脑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个座位</h3>
+            <p>一家老影院连续七天在同一座位发现无人认领的票根，悬疑线索层层递进，结尾反转干脆。</p>
+            <div class="card-meta"><span>悬疑</span><span>121分钟</span><span>陆衡 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞第七个座位">👍 <span class="num">189</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏第七个座位">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="街角放映员 剧情 秦舟">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film6/640/400" alt="剧情片街角放映员剧照，老式胶片放映机投射出光束照亮墙面" loading="lazy" width="640" height="400">
+            <span class="tag">影迷必看</span>
+          </div>
+          <div class="card-body">
+            <h3>街角放映员</h3>
+            <p>一部关于胶片、街巷与记忆的温情剧情片，用缓慢的镜头讲述一个放映员三十年的坚持。</p>
+            <div class="card-meta"><span>剧情</span><span>107分钟</span><span>秦舟 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞街角放映员">👍 <span class="num">141</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏街角放映员">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="沙漏之城 科幻 白屿">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film7/640/400" alt="科幻电影沙漏之城剧照，倒悬的城市建筑与流动的沙粒形成对比" loading="lazy" width="640" height="400">
+            <span class="tag">视觉奇观</span>
+          </div>
+          <div class="card-body">
+            <h3>沙漏之城</h3>
+            <p>时间加速的城市里，一名维修工发现全城钟表都被悄悄调慢了七分钟，科幻设定严密。</p>
+            <div class="card-meta"><span>科幻</span><span>134分钟</span><span>白屿 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞沙漏之城">👍 <span class="num">167</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏沙漏之城">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-title="夜班密令 动作 郝川">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-film8/640/400" alt="动作片夜班密令剧照，深夜码头仓库的追捕对峙画面" loading="lazy" width="640" height="400">
+            <span class="tag">限时热映</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班密令</h3>
+            <p>退役勤务员接手夜间巡查任务，意外卷入一条跨港口的秘密运输线，节奏明快、台词利落。</p>
+            <div class="card-meta"><span>动作</span><span>111分钟</span><span>郝川 导演</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞夜班密令">👍 <span class="num">132</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏夜班密令">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="series" style="background:#eef3ff">
+    <div class="container">
+      <h2>最新电视剧 · 热播剧集追踪</h2>
+      <p class="section-lead">最新电视剧板块按播出进度分组，标注更新频率与集数，方便追更。圆通影院建议按题材挑选：偏爱现实题材的观众可从家庭群像剧入手，喜欢节奏快的则优先看悬疑与职场线。</p>
+
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv1/640/400" alt="热播电视剧长街灯火剧照，夜晚老街两侧挂满灯笼与行人影子" loading="lazy" width="640" height="400">
+            <span class="tag">正在热播</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>三代同堂的老街人家，用四十集篇幅写下一条街的兴衰与人情冷暖，每周四、五更新。</p>
+            <div class="card-meta"><span>家庭群像</span><span>更新至 28 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞长街灯火">👍 <span class="num">264</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏长街灯火">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv2/640/400" alt="悬疑电视剧雾山档案剧照，山间雾气中的旧式档案馆建筑" loading="lazy" width="640" height="400">
+            <span class="tag">口碑上升</span>
+          </div>
+          <div class="card-body">
+            <h3>雾山档案</h3>
+            <p>山区县城接连发生失踪案，年轻档案员从旧卷宗中发现线索，双线叙事层层收束。</p>
+            <div class="card-meta"><span>悬疑</span><span>更新至 16 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞雾山档案">👍 <span class="num">231</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏雾山档案">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv3/640/400" alt="职场电视剧通勤线剧照，地铁站台早高峰人流与站牌" loading="lazy" width="640" height="400">
+            <span class="tag">都市职场</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤线</h3>
+            <p>以一条地铁线串联四位年轻人的工作与生活，台词贴近日常，被观众称为年度下饭剧。</p>
+            <div class="card-meta"><span>都市</span><span>全 32 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞通勤线">👍 <span class="num">198</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏通勤线">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv4/640/400" alt="古装电视剧烟雨驿站剧照，雨后古道旁的木构驿站与马匹" loading="lazy" width="640" height="400">
+            <span class="tag">古装佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>烟雨驿站</h3>
+            <p>一座边关驿站成为消息中转之地，商旅、信使与兵卒的故事在此交汇，服化道考究。</p>
+            <div class="card-meta"><span>古装</span><span>更新至 22 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞烟雨驿站">👍 <span class="num">176</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏烟雨驿站">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv5/640/400" alt="医疗题材电视剧值班室剧照，深夜医院走廊与值班灯箱" loading="lazy" width="640" height="400">
+            <span class="tag">现实题材</span>
+          </div>
+          <div class="card-body">
+            <h3>值班室</h3>
+            <p>聚焦基层医院夜班，展现值班医生与急诊科群像，剧集节奏克制，细节扎实。</p>
+            <div class="card-meta"><span>医疗</span><span>全 26 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞值班室">👍 <span class="num">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏值班室">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuantong-tv6/640/400" alt="青春电视剧操场边的夏天剧照，放学后操场上奔跑的学生剪影" loading="lazy" width="640" height="400">
+            <span class="tag">青春校园</span>
+          </div>
+          <div class="card-body">
+            <h3>操场边的夏天</h3>
+            <p>一所县城中学的少年成长群像，围绕一次校运会展开，怀旧氛围与真实校园细节并重。</p>
+            <div class="card-meta"><span>青春</span><span>更新至 12 集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞操场边的夏天">👍 <span class="num">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏操场边的夏天">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="schedule">
+    <div class="container">
+      <h2>圆通影院今日排片表</h2>
+      <p class="section-lead">放映厅共 12 个，其中 3 个为巨幕厅、2 个为杜比全景声厅。以下为 12 月 3 日主要场次，实际时间以现场公告为准，建议提前十五分钟入场。</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">圆通影院2026年12月3日主要影片排片时间表</caption>
+          <thead>
+            <tr><th scope="col">放映厅</th><th scope="col">影片</th><th scope="col">类型</th><th scope="col">场次时间</th><th scope="col">时长</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1号巨幕厅</td><td>深空回声</td><td>科幻</td><td>10:20 / 14:05 / 19:30</td><td>128分钟</td></tr>
+            <tr><td>2号厅</td><td>春潮渡口</td><td>剧情</td><td>11:10 / 16:40 / 21:00</td><td>112分钟</td></tr>
+            <tr><td>3号厅</td><td>铁轨疾行</td><td>动作</td><td>09:50 / 13:30 / 18:20</td><td>118分钟</td></tr>
+            <tr><td>4号厅</td><td>云上的面包房</td><td>动画</td><td>10:00 / 15:00 / 18:10</td><td>96分钟</td></tr>
+            <tr><td>5号全景声厅</td><td>第七个座位</td><td>悬疑</td><td>12:40 / 17:15 / 20:50</td><td>121分钟</td></tr>
+            <tr><td>6号厅</td><td>沙漏之城</td><td>科幻</td><td>11:30 / 16:05 / 20:10</td><td>134分钟</td></tr>
+            <tr><td>7号厅</td><td>夜班密令</td><td>动作</td><td>10:45 / 14:55 / 19:45</td><td>111分钟</td></tr>
+            <tr><td>8号厅</td><td>街角放映员</td><td>剧情</td><td>09:40 / 15:35 / 21:20</td><td>107分钟</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#eef3ff">
+    <div class="container">
+      <h2>影视资讯 · 圆通影院动态</h2>
+      <p class="section-lead">关注圆通影院的影迷活动与最新电影最新电视剧资讯，第一时间掌握首映礼、主创见面会与会员专场安排。</p>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12月03日</div>
+          <div>
+            <h3>《深空回声》举办影片会后专场，导演林见舟到场交流</h3>
+            <p>圆通影院 1 号巨幕厅在 19:30 场次结束后设置二十分钟映后交流环节，观众可现场提问剧本结构与拍摄现场的工作方式。该场次为科幻题材专场，建议提前入场。</p>
+            <span class="readmore">了解详情 →</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12月01日</div>
+          <div>
+            <h3>最新电视剧《雾山档案》会员免费看前四集</h3>
+            <p>为回应当周热播剧集的追更需求，圆通影院会员在活动期间可免费观看《雾山档案》前四集，并参与剧集讨论区的线索整理。</p>
+            <span class="readmore">了解详情 →</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月29日</div>
+          <div>
+            <h3>亲子动画专场升级，增加低音量版本放映</h3>
+            <p>《云上的面包房》每周六上午增加低音量版本场次，适合带低龄儿童观影的家庭，影厅同时调整了灯光与座椅间距。</p>
+            <span class="readmore">了解详情 →</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月26日</div>
+          <div>
+            <h3>悬疑片单专题上线，包含五部最新电影与三部热播剧</h3>
+            <p>专题汇总《第七个座位》《雾山档案》等推理向作品，并整理时间线资料卡，方便观众在上映或播出后回看伏笔。</p>
+            <span class="readmore">了解详情 →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="container">
+      <h2>观影指南 · 如何挑选今晚的这一部</h2>
+      <p class="section-lead">面对每天更新的最新电影与最新电视剧，挑片其实有章可循。以下四点来自圆通影院常年积累的选片经验，配合片单与排片表使用更高效。</p>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <div class="guide-num">01</div>
+          <h3>先看时长再定场次</h3>
+          <p>百分钟以内的作品适合工作日晚上，两个小时以上的构想类新片更适合周末整段时间。圆通影院在每张卡片上都标注片长，便于安排。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">02</div>
+          <h3>按情绪挑类型</h3>
+          <p>疲惫时选轻松的动画与都市剧集，注意力集中时看悬疑与科幻。类型标签会比评分更直接地告诉你这部作品适合当下的状态。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">03</div>
+          <h3>追剧注意更新节奏</h3>
+          <p>每周双更的剧集适合分段观看，一次放出的全集更适合周末连看。圆通影院在剧集卡片标明更新至第几集，避免看半截被吊住。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">04</div>
+          <h3>善用收藏与点赞</h3>
+          <p>把想看的片子先收藏，点赞后你会更容易在同类型推荐中看到相似作品。这些状态仅保存在当前浏览器，不影响他人统计。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="member">
+    <div class="container">
+      <div class="member-wrap">
+        <div>
+          <h2>订阅圆通影院片单通知</h2>
+          <p>留下常用邮箱，即可在每周四收到最新电影与最新电视剧的更新摘要，包括新上映场次、剧集更新时间与会员专场信息。我们只发送片单相关内容，随时可取消订阅。</p>
+        </div>
+        <form class="member-form" id="memberForm" novalidate>
+          <label class="sr-only" for="memberEmail">电子邮箱</label>
+          <input id="memberEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅片单</button>
+        </form>
+        <p class="member-msg" id="memberMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <h2>常见问题</h2>
+      <p class="section-lead">关于圆通影院最新电影最新电视剧片单的更新频率、场次信息与会员权益，这里统一解答。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每日根据院线上映与剧集播出情况更新，每周四再整理一次完整版最新电影最新电视剧片单，方便一次性查看全部变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">排片时间会因为天气或活动调整吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。遇到大型活动、极端天气或临时影厅维护，圆通影院将在页面资讯区与现场公告同步调整，建议出门前再确认一次当日场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会在其他设备同步吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当前版本把点赞与收藏状态保存在本地浏览器，换设备后不会自动带过去，但重新点击即可恢复记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员专场与普通场次有什么区别？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会员专场通常在非高峰时段放映，座位可提前锁定，部分场次附赠映后交流或剧集讨论环节，内容与普通场次相同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把喜欢的影片分享给朋友？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在影片卡片上点击分享图标即可复制当前页面链接，粘贴到聊天窗口发送。若浏览器不支持自动复制，页面会提示手动复制地址。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>圆通影院</h3>
+        <p style="font-size:.88rem;color:#a9b6da;max-width:34ch">圆通影院最新电影最新电视剧片单平台，专注影迷的选片体验，每日更新院线新片与热播剧集。</p>
+      </div>
+      <div>
+        <h3>片单入口</h3>
+        <ul>
+          <li><a href="#films">最新电影</a></li>
+          <li><a href="#series">最新电视剧</a></li>
+          <li><a href="#schedule">今日排片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影服务</h3>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与到店</h3>
+        <ul>
+          <li>影城大道 88 号</li>
+          <li>营业时间 09:00–24:00</li>
+          <li>服务热线 000-0000-0000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 圆通影院 · 最新电影与最新电视剧片单</span>
+      <span>页面内容为片单展示示例，场次以现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 电影筛选与搜索 */
+  var filmGrid = document.getElementById('filmGrid');
+  var filmCards = Array.prototype.slice.call(filmGrid.querySelectorAll('.card'));
+  var filmSearch = document.getElementById('filmSearch');
+  var filmHint = document.getElementById('filmHint');
+  var chipsWrap = document.getElementById('filmChips');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var kw = filmSearch.value.trim().toLowerCase();
+    var visible = 0;
+    filmCards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var key = (card.getAttribute('data-title') || '').toLowerCase();
+      var okType = (activeFilter === '全部') || (type === activeFilter);
+      var okKw = kw === '' || key.indexOf(kw) !== -1;
+      var show = okType && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw !== ''){
+      filmHint.textContent = visible > 0 ? '找到 ' + visible + ' 部相关影片' : '没有匹配的影片，换个关键词试试';
+    } else {
+      filmHint.textContent = '共 ' + visible + ' 部影片';
+    }
+  }
+  chipsWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipsWrap.querySelectorAll('.chip'), function(c){
+      c.classList.remove('is-active');
+    });
+    btn.classList.add('is-active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+  filmSearch.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.toggle('is-liked')){
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢支持');
+      } else {
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.querySelector('span').textContent = saved ? '已收藏' : '收藏';
+      saveBtn.querySelector('span').previousSibling && (saveBtn.firstChild.nodeValue = saved ? '★ ' : '☆ ');
+      showToast(saved ? '已加入收藏片单' : '已移出收藏片单');
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.querySelector('.faq-list');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  var memberForm = document.getElementById('memberForm');
+  var memberEmail = document.getElementById('memberEmail');
+  var memberMsg = document.getElementById('memberMsg');
+  memberForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = memberEmail.value.trim();
+    if(v === '' || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      memberMsg.textContent = '请填写有效的邮箱地址后再订阅。';
+      return;
+    }
+    memberMsg.textContent = '订阅成功，我们将在每周四把最新电影最新电视剧片单发送至 ' + v + '。';
+    memberEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+      </html>
